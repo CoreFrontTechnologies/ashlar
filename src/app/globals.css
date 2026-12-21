@@ -1,23 +1,6 @@
-@import "tailwindcss";
-
-@theme {
-  --font-serif: var(--font-newsreader), Georgia, Cambria, "Times New Roman", Times, serif;
-  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-
-  --color-ivory: #FAF6EE;
-  --color-ivory-soft: #FBF9F4;
-  --color-ivory-border: #E5DDD0;
-  --color-ivory-grid: #EAE1D2;
-  --color-ink: #17120E;
-  --color-ink-surface: #221B16;
-  --color-ink-border: #3A3027;
-  --color-stone: #5E564D;
-  --color-stone-muted: #786F65;
-  --color-copper: #A64B17;
-  --color-copper-hover: #8D3E12;
-  --color-copper-tint: #F4E7DF;
-}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 @layer base {
   html {
@@ -29,13 +12,13 @@
   body {
     background-color: #FAF6EE;
     color: #17120E;
-    font-family: var(--font-sans);
+    font-family: var(--font-plus-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
 
   h1, h2, h3, .font-editorial {
-    font-family: var(--font-serif);
+    font-family: var(--font-newsreader), Georgia, Cambria, "Times New Roman", Times, serif;
   }
 
   *:focus-visible {
